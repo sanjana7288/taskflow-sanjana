@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  margin: 0;
+}
+
+/* buttons */
+button {
+  background: #e23744;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* inputs */
+input, select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* DARK MODE */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.dark div {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+}
+
+.dark input {
+  background: #2c2c2c;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+.dark button {
+  background: #333;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f9f9f9;
+  color: #000;
+}
+
+/* DARK MODE FULL SCREEN */
+body.dark {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+/* cards / containers */
+body.dark div {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+/* inputs */
+/* body.dark input {
+  background: #815858;
+  color: #fff;
+  border: 1px solid #555;
+} */
+
+/* buttons */
+body.dark button {
+  background: #333;
+  color: #fff;
+}
+
+body.dark button {
+  background: #e23744;   /* Zomato red */
+  color: #fff;
+  border: none;
+}
+
+
+body.dark button:hover {
+  opacity: 0.9;
+}
+
+body.dark input {
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+body.dark input::placeholder {
+  color: #aaa;
+}
