@@ -1,4 +1,4 @@
-# Taskbite – Project & Task Management UI
+# Frontend only - Taskbite – Project & Task Management UI
 
 A modern **React-based task management application** that allows users to manage projects (restaurants) and tasks with a clean, responsive UI. Built with a focus on performance, usability, and real-world frontend architecture.
 
